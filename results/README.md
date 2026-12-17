@@ -1,4 +1,4 @@
-# GUI grounding results · 14/16 complete
+# GUI grounding results · 15/16 complete
 
 | Dataset | GUI-Actor | Actor | Verifier | Adaptive crop | +3 | +5 | +3 vs Verifier (pp) |
 |---|---|---:|---:|---:|---:|---:|---:|
@@ -16,7 +16,7 @@
 | OSWorld-G | Qwen2.5-7B | 48.76% | 44.68% | 43.97% | 43.62% | 43.62% | -1.06 |
 | UI-Vision | Qwen2-2B | 17.67% | 18.64% | 19.99% | 20.20% | 20.09% | +1.57 |
 | UI-Vision | Qwen2-7B | 21.03% | 21.40% | 22.62% | 22.66% | 22.62% | +1.26 |
-| UI-Vision | Qwen2.5-3B | - | - | - | - | - | - |
+| UI-Vision | Qwen2.5-3B | 22.05% | 20.97% | 21.94% | 21.94% | 21.91% | +0.97 |
 | UI-Vision | Qwen2.5-7B | - | - | - | - | - | - |
 
 The verifier reranks up to five candidates. +3 and +5 add candidates from a second scale after adaptive cropping. A dash indicates a pending evaluation.
