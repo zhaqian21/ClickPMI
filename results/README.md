@@ -1,4 +1,4 @@
-# GUI grounding results · 11/16 complete
+# GUI grounding results · 12/16 complete
 
 | Dataset | GUI-Actor | Actor | Verifier | Adaptive crop | +3 | +5 | +3 vs Verifier (pp) |
 |---|---|---:|---:|---:|---:|---:|---:|
@@ -9,7 +9,7 @@
 | ScreenSpot-v2 | Qwen2-2B | 88.68% | 89.62% | 89.70% | 90.02% | 90.02% | +0.39 |
 | ScreenSpot-v2 | Qwen2-7B | 90.33% | 90.49% | 90.49% | 90.57% | 90.57% | +0.08 |
 | ScreenSpot-v2 | Qwen2.5-3B | 90.33% | 91.04% | 90.57% | 90.80% | 90.88% | -0.24 |
-| ScreenSpot-v2 | Qwen2.5-7B | - | - | - | - | - | - |
+| ScreenSpot-v2 | Qwen2.5-7B | 93.08% | 93.16% | 92.85% | 92.69% | 92.69% | -0.47 |
 | OSWorld-G | Qwen2-2B | 40.60% | 39.36% | 40.60% | 40.78% | 40.96% | +1.42 |
 | OSWorld-G | Qwen2-7B | 45.04% | 42.73% | 43.79% | 43.44% | 43.62% | +0.71 |
 | OSWorld-G | Qwen2.5-3B | 45.92% | 42.73% | 43.79% | 43.79% | 43.62% | +1.06 |
