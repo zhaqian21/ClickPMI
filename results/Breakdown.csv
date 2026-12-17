@@ -1,6 +1,6 @@
 Subset,GUI-Actor,N,Actor,Verifier,Single crop,Multiscale only +5,Adaptive crop,Adaptive +1,Adaptive +2,Adaptive +3,Adaptive +4,Adaptive +5
 OSWorld-G clickable,Qwen2-2B,510,44.90%,43.53%,44.51%,45.10%,44.90%,45.10%,44.71%,45.10%,45.29%,45.29%
-OSWorld-G clickable,Qwen2-7B,510,-,-,-,-,-,-,-,-,-,-
+OSWorld-G clickable,Qwen2-7B,510,49.80%,47.25%,48.24%,47.65%,48.43%,48.63%,48.24%,48.04%,48.24%,48.24%
 OSWorld-G clickable,Qwen2.5-3B,510,50.78%,47.25%,47.65%,47.45%,48.43%,48.63%,48.63%,48.43%,48.43%,48.24%
 OSWorld-G clickable,Qwen2.5-7B,510,53.92%,49.41%,50.39%,49.02%,48.63%,48.43%,48.43%,48.24%,48.24%,48.24%
 UI-Vision basic,Qwen2-2B,1772,-,-,-,-,-,-,-,-,-,-
