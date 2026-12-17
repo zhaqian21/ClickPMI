@@ -26,3 +26,5 @@ ScreenSpot-Pro uses 956 deduplicated examples. The 2B run informed method select
 [All variants](ClickPMI-Main.csv) · [Hit counts](counts.json)
 
 Hit counts follow the CSV method order. Within each block the models follow the order above. Rows 7–10, 11–14 and 15–18 cover the first three benchmarks. Rows 25–28 cover the overlapping OSWorld-G clickable subset. Rows 32–35, 36–39 and 40–43 cover the three UI-Vision groups.
+
+[Subset results](Breakdown.csv)
