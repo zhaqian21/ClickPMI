@@ -1,0 +1,28 @@
+# GUI grounding results · 8/16 complete
+
+| Dataset | GUI-Actor | Actor | Verifier | Adaptive crop | +3 | +5 | +3 vs Verifier (pp) |
+|---|---|---:|---:|---:|---:|---:|---:|
+| ScreenSpot-Pro | Qwen2-2B | 38.39% | 41.32% | 43.62% | 44.04% | 43.93% | +2.72 |
+| ScreenSpot-Pro | Qwen2-7B | 42.99% | 45.92% | 47.38% | 47.49% | 47.49% | +1.57 |
+| ScreenSpot-Pro | Qwen2.5-3B | 43.10% | 46.55% | 48.95% | 48.85% | 48.85% | +2.30 |
+| ScreenSpot-Pro | Qwen2.5-7B | 47.28% | 48.54% | 50.94% | 51.15% | 51.05% | +2.62 |
+| ScreenSpot-v2 | Qwen2-2B | 88.68% | 89.62% | 89.70% | 90.02% | 90.02% | +0.39 |
+| ScreenSpot-v2 | Qwen2-7B | - | - | - | - | - | - |
+| ScreenSpot-v2 | Qwen2.5-3B | - | - | - | - | - | - |
+| ScreenSpot-v2 | Qwen2.5-7B | - | - | - | - | - | - |
+| OSWorld-G | Qwen2-2B | 40.60% | 39.36% | 40.60% | 40.78% | 40.96% | +1.42 |
+| OSWorld-G | Qwen2-7B | - | - | - | - | - | - |
+| OSWorld-G | Qwen2.5-3B | 45.92% | 42.73% | 43.79% | 43.79% | 43.62% | +1.06 |
+| OSWorld-G | Qwen2.5-7B | 48.76% | 44.68% | 43.97% | 43.62% | 43.62% | -1.06 |
+| UI-Vision | Qwen2-2B | - | - | - | - | - | - |
+| UI-Vision | Qwen2-7B | - | - | - | - | - | - |
+| UI-Vision | Qwen2.5-3B | - | - | - | - | - | - |
+| UI-Vision | Qwen2.5-7B | - | - | - | - | - | - |
+
+The verifier reranks up to five candidates. +3 and +5 add candidates from a second scale after adaptive cropping. A dash indicates a pending evaluation.
+
+ScreenSpot-Pro uses 956 deduplicated examples. The 2B run informed method selection. ScreenSpot-v2 uses 1,272 examples. OSWorld-G includes all 564 tasks, including 54 refusals counted as misses. UI-Vision reports the unweighted mean across basic (1,772), functional (1,772) and spatial (1,935) grounding examples.
+
+[All variants](ClickPMI-Main.csv) · [Hit counts](counts.json)
+
+Hit counts follow the CSV method order. Within each block the models follow the order above. Rows 7–10, 11–14 and 15–18 cover the first three benchmarks. Rows 25–28 cover the overlapping OSWorld-G clickable subset. Rows 32–35, 36–39 and 40–43 cover the three UI-Vision groups.
