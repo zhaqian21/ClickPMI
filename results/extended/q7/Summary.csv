@@ -1,0 +1,14 @@
+GUI-Actor,Dataset,Split,Metric or subset,Shards,N,actor,base,local,medium_only,tight,plus1,plus2,plus3,plus4,plus5
+GUI-Actor-7B-Qwen2-VL,GUI-Primitives,pool,all,1/4,250,23.2000,22.4000,22.8000,22.8000,22.0000,22.0000,22.0000,22.4000,22.4000,22.4000
+GUI-Actor-7B-Qwen2-VL,GUI-Primitives,pool,both_correct,1/4,125,14.4000,14.4000,14.4000,14.4000,14.4000,14.4000,14.4000,14.4000,14.4000,14.4000
+GUI-Actor-7B-Qwen2-VL,GUI-Primitives,pool,clean,1/4,58,18.9655,17.2414,17.2414,17.2414,17.2414,17.2414,17.2414,17.2414,17.2414,17.2414
+GUI-Actor-7B-Qwen2-VL,GUI-Primitives,pool,distractor,1/4,250,3.2000,3.2000,3.2000,3.2000,3.2000,3.2000,3.2000,3.2000,3.2000,3.2000
+GUI-Actor-7B-Qwen2-VL,GUI-Primitives,pool,primitive=alignment,1/4,36,8.3333,2.7778,2.7778,2.7778,2.7778,2.7778,2.7778,2.7778,2.7778,2.7778
+GUI-Actor-7B-Qwen2-VL,GUI-Primitives,pool,primitive=containment,1/4,42,4.7619,2.3810,2.3810,2.3810,2.3810,2.3810,2.3810,2.3810,2.3810,2.3810
+GUI-Actor-7B-Qwen2-VL,GUI-Primitives,pool,primitive=list_ordinal,1/4,38,84.2105,84.2105,84.2105,84.2105,84.2105,84.2105,84.2105,84.2105,84.2105,84.2105
+GUI-Actor-7B-Qwen2-VL,GUI-Primitives,pool,primitive=occlusion,1/4,28,7.1429,3.5714,3.5714,3.5714,3.5714,3.5714,3.5714,3.5714,3.5714,3.5714
+GUI-Actor-7B-Qwen2-VL,GUI-Primitives,pool,primitive=proximity,1/4,38,7.8947,7.8947,10.5263,10.5263,7.8947,7.8947,7.8947,10.5263,10.5263,10.5263
+GUI-Actor-7B-Qwen2-VL,GUI-Primitives,pool,primitive=rel_pos_horizontal,1/4,34,29.4118,35.2941,35.2941,35.2941,35.2941,35.2941,35.2941,35.2941,35.2941,35.2941
+GUI-Actor-7B-Qwen2-VL,GUI-Primitives,pool,primitive=rel_pos_vertical,1/4,34,17.6471,17.6471,17.6471,17.6471,14.7059,14.7059,14.7059,14.7059,14.7059,14.7059
+GUI-Actor-7B-Qwen2-VL,GUI-Primitives,pool,source=synthetic,1/4,178,32.0225,30.3371,30.3371,30.8989,29.7753,29.7753,29.7753,30.3371,30.3371,30.3371
+GUI-Actor-7B-Qwen2-VL,GUI-Primitives,pool,source=ui_vision,1/4,72,1.3889,2.7778,4.1667,2.7778,2.7778,2.7778,2.7778,2.7778,2.7778,2.7778
