@@ -12,3 +12,4 @@ GUI-Actor-3B-Qwen2.5-VL,GUI-Primitives,pool,primitive=rel_pos_horizontal,4/4,142
 GUI-Actor-3B-Qwen2.5-VL,GUI-Primitives,pool,primitive=rel_pos_vertical,4/4,142,28.8732,24.6479,23.9437,24.6479,23.9437,23.9437,23.9437,23.9437,23.9437,23.9437
 GUI-Actor-3B-Qwen2.5-VL,GUI-Primitives,pool,source=synthetic,4/4,704,31.5341,29.9716,29.8295,30.1136,29.9716,29.9716,30.1136,30.1136,30.1136,30.1136
 GUI-Actor-3B-Qwen2.5-VL,GUI-Primitives,pool,source=ui_vision,4/4,290,2.7586,2.0690,2.7586,2.4138,2.7586,2.4138,2.4138,2.4138,2.4138,2.4138
+GUI-Actor-3B-Qwen2.5-VL,WinDeskGround,single,all,1/4,339,96.4602,94.1003,94.3953,94.3953,94.1003,94.3953,94.3953,94.3953,94.3953,94.3953
