@@ -21,7 +21,7 @@ Qwen2-2B,WinDeskGround/semantic/sim_level_2,0/4,0,1356
 Qwen2-2B,WinDeskGround/semantic/sim_level_3,0/4,0,1356
 Qwen2-2B,WinDeskGround/semantic/sim_level_4,0/4,0,1356
 Qwen2-2B,WinDeskGround/semantic/sim_level_5,0/4,0,1356
-Qwen2-7B,GUI-Primitives,0/4,0,994
+Qwen2-7B,GUI-Primitives,2/4,498,994
 Qwen2-7B,WinDeskGround/single,0/4,0,1356
 Qwen2-7B,WinDeskGround/L1,0/4,0,1356
 Qwen2-7B,WinDeskGround/L2,0/4,0,1356
