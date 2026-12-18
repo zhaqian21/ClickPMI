@@ -28,7 +28,7 @@ Qwen2-7B,WinDeskGround/L2,0/4,0,1356
 Qwen2-7B,WinDeskGround/L3,0/4,0,1356
 Qwen2-7B,WinDeskGround/L4,0/4,0,1356
 Qwen2-7B,WinDeskGround/L5,0/4,0,1356
-Qwen2.5-3B,GUI-Primitives,0/4,0,994
+Qwen2.5-3B,GUI-Primitives,4/4,994,994
 Qwen2.5-3B,WinDeskGround/single,0/4,0,1356
 Qwen2.5-3B,WinDeskGround/L1,0/4,0,1356
 Qwen2.5-3B,WinDeskGround/L2,0/4,0,1356
