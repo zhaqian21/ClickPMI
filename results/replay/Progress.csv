@@ -13,7 +13,7 @@ Qwen2-2B,WinDeskGround/clutter/win_8,4/4,1356,1356
 Qwen2-2B,WinDeskGround/clutter/win_12,4/4,1356,1356
 Qwen2-2B,WinDeskGround/occlusion/visible_100_100,4/4,1356,1356
 Qwen2-2B,WinDeskGround/occlusion/visible_80_90,3/4,1017,1356
-Qwen2-2B,WinDeskGround/occlusion/visible_80_70,0/4,0,1356
+Qwen2-2B,WinDeskGround/occlusion/visible_80_70,1/4,339,1356
 Qwen2-2B,WinDeskGround/occlusion/visible_70_50,0/4,0,1356
 Qwen2-2B,WinDeskGround/occlusion/visible_30_50,0/4,0,1356
 Qwen2-2B,WinDeskGround/semantic/sim_level_1,0/4,0,1356
