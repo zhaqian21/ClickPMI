@@ -1,2 +1,2 @@
 GUI-Actor,Dataset,Split,Metric or subset,Shards,N,actor,base,local,medium_only,tight,plus1,plus2,plus3,plus4,plus5
-GUI-Actor-7B-Qwen2.5-VL,WinDeskGround,clutter/win_2,all,1/4,339,90.8555,89.6755,90.2655,90.5605,90.5605,90.5605,90.5605,90.5605,90.5605,90.5605
+GUI-Actor-7B-Qwen2.5-VL,WinDeskGround,clutter/win_2,all,2/4,678,91.8879,90.5605,90.8555,91.0029,90.8555,90.8555,90.8555,90.8555,90.8555,90.8555
