@@ -53,7 +53,7 @@ Qwen2.5-7B,WinDeskGround/occlusion/visible_80_70,4/4,1356,1356
 Qwen2.5-7B,WinDeskGround/occlusion/visible_70_50,4/4,1356,1356
 Qwen2.5-7B,WinDeskGround/occlusion/visible_30_50,4/4,1356,1356
 Qwen2.5-7B,WinDeskGround/semantic/sim_level_1,4/4,1356,1356
-Qwen2.5-7B,WinDeskGround/semantic/sim_level_2,1/4,339,1356
+Qwen2.5-7B,WinDeskGround/semantic/sim_level_2,2/4,678,1356
 Qwen2.5-7B,WinDeskGround/semantic/sim_level_3,0/4,0,1356
 Qwen2.5-7B,WinDeskGround/semantic/sim_level_4,0/4,0,1356
 Qwen2.5-7B,WinDeskGround/semantic/sim_level_5,0/4,0,1356
